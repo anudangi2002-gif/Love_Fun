@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Special Question For You ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated Love Background Layer -->
+  <div class="love-bg" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div id="floatingHearts" class="floating-hearts"></div>
+  </div>
+
+  <!-- Click Heart Sprinkles Layer -->
+  <div id="sprinkleLayer" class="sprinkle-layer" aria-hidden="true"></div>
+
+  <!-- Main Card Container -->
+  <main class="stage">
+    <section class="card" id="mainCard" aria-live="polite">
+      <!--
+        ==========================================================
+        CUSTOMIZE THE NAME HEADING BELOW:
+        Replace "My Sweetheart" with whatever name you want!
+        ==========================================================
+      -->
+      <h1 class="name-heading" id="nameHeading">Shagufta JaaN 💕</h1>
+
+      <!-- Page 1 & Page 2: Question View -->
+      <div class="view view-question active" id="questionView">
+        <div class="heart-emblem" aria-hidden="true">
+          <span class="pulse-heart">💖</span>
+        </div>
+
+        <h2 class="question-text" id="questionText">Do You Love Me ?</h2>
+        <p class="tease-message" id="teaseMessage" aria-live="polite"></p>
+
+        <div class="button-group" id="buttonGroup">
+          <button type="button" class="btn btn-yes" id="yesBtn">
+            <span class="btn-icon" aria-hidden="true">❤️</span>
+            <span>Yes</span>
+          </button>
+          <button type="button" class="btn btn-no" id="noBtn">
+            <span class="btn-icon" aria-hidden="true">💔</span>
+            <span>No</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Page 3: Celebration View -->
+      <div class="view view-congrats" id="congratsView" hidden>
+        <div class="celebration-emblem" aria-hidden="true">
+          <span class="ring-emoji">💍</span>
+          <span class="hearts-emoji">💞</span>
+        </div>
+
+        <h2 class="congrats-text">CONGRATULATIONS ,,, YOU ARE MINE !</h2>
+        <p class="congrats-subtext">Forever &amp; always, my heart belongs to you ✨</p>
+
+        <button type="button" class="btn btn-replay" id="replayBtn">
+          Ask Again 💌
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
